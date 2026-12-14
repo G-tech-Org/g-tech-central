@@ -57,6 +57,13 @@ const PROJECTS: Project[] = [
     video: '/portfolio/networking/networking-installation-2.mp4',
   },
   {
+    title: 'Network Installation',
+    category: 'Networking',
+    image: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=85',
+    alt: 'Professional networking installation work',
+    video: '/portfolio/networking/networking-installation-3.mp4',
+  },
+  {
     title: 'Product Launch Reel',
     category: 'Media',
     image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=85',
@@ -158,6 +165,11 @@ export default function Portfolio() {
                     controls
                     playsInline
                     preload="metadata"
+                    onPlay={(event) => {
+                      document.querySelectorAll('video').forEach((video) => {
+                        if (video !== event.currentTarget) video.pause();
+                      });
+                    }}
                     className={`h-full w-full transition-transform duration-500 group-hover:scale-105 ${
                       project.title.startsWith('Clean City') ? 'object-contain p-2' : 'object-cover'
                     }`}
