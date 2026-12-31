@@ -50,7 +50,7 @@ function LocationMap({ location }: { location: LocationInfo }) {
 
 export default function Locations() {
   return (
-    <main className="bg-surface min-h-screen">
+    <main className="bg-transparent min-h-screen">
       <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
         <header className="mb-12 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
           <div>

@@ -43,7 +43,7 @@ export default function Contact() {
   }
 
   return (
-    <main className="bg-surface">
+    <main className="bg-transparent">
       <section className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
           <div>

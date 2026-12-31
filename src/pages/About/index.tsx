@@ -24,7 +24,7 @@ const LEADERS = [
 
 export default function About() {
   return (
-    <main className="bg-surface">
+    <main className="bg-transparent">
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 grid-fade opacity-50" aria-hidden="true" />
         <div className="relative max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-10 lg:gap-16 items-end">

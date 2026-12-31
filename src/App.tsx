@@ -73,7 +73,7 @@ function RouteMotion({ children }: { children: ReactNode }) {
 function App() {
   return (
     <BrowserRouter>
-      <div className="flex flex-col min-h-screen bg-background text-on-background">
+      <div className="app-background flex flex-col min-h-screen bg-background text-on-background">
         <Header />
         <RouteMotion>
           <AppRoutes />

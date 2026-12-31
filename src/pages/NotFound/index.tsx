@@ -2,7 +2,7 @@ import { Button } from '@components/ui';
 
 export default function NotFound() {
   return (
-    <main className="bg-surface min-h-[60vh] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop py-24">
+    <main className="bg-transparent min-h-[60vh] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop py-24">
       <p className="eyebrow mb-4">404</p>
       <h1 className="font-headline-md text-headline-md md:font-display-lg-mobile md:text-display-lg-mobile text-on-background mb-4">
         Page not found

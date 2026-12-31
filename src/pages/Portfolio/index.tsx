@@ -133,7 +133,7 @@ export default function Portfolio() {
     : PROJECTS.filter((project) => project.category === activeFilter);
 
   return (
-    <main className="bg-surface min-h-screen">
+    <main className="bg-transparent min-h-screen">
       <section className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-16 md:pt-24 pb-12">
         <p className="eyebrow mb-4">Selected work</p>
         <h1 className="font-headline-md text-headline-md md:font-display-lg-mobile md:text-display-lg-mobile text-on-background mb-5 max-w-3xl">
