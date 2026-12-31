@@ -74,6 +74,12 @@ function App() {
   return (
     <BrowserRouter>
       <div className="app-background flex flex-col min-h-screen bg-background text-on-background">
+        <img
+          src="/brand/g-tech-symbol.png"
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none fixed z-0 -right-28 top-28 h-[34rem] w-[34rem] opacity-[0.055] sm:opacity-[0.075]"
+        />
         <Header />
         <RouteMotion>
           <AppRoutes />

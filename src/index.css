@@ -146,6 +146,11 @@
       var(--theme-background);
   }
 
+  .app-background > :not(img) {
+    position: relative;
+    z-index: 1;
+  }
+
   .app-background::before {
     content: "";
     pointer-events: none;
