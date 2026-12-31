@@ -137,7 +137,7 @@ export default function Home() {
           </p>
           <div className="home-hero-actions flex flex-col sm:flex-row gap-4 pt-10">
             <Button type="button" variant="primary" size="md" onClick={() => dispatch(openQuoteModal())}>
-              Get a Quote
+              Request a Service
             </Button>
             <Button to="/services" variant="ghost" size="md">
               Explore our services

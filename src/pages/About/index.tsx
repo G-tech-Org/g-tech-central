@@ -143,7 +143,7 @@ export default function About() {
       <PageCta
         title="Ready to grow your brand or business?"
         body="Let’s talk about the creative, digital, and technical support that will help you move forward with confidence."
-        actionLabel="Get a Quote"
+        actionLabel="Request a Service"
       />
     </main>
   );

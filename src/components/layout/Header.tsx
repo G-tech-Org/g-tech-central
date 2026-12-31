@@ -49,7 +49,7 @@ export default function Header() {
         </div>
         <div className="hidden lg:flex shrink-0 items-center">
           <Button type="button" variant="primary" size="sm" onClick={handleOpenQuote}>
-            Get a Quote <span aria-hidden="true">↗</span>
+            Request a Service <span aria-hidden="true">↗</span>
           </Button>
         </div>
         <button
@@ -101,7 +101,7 @@ export default function Header() {
             ))}
           </div>
           <Button type="button" variant="primary" className="mt-3 w-full" onClick={handleOpenQuote}>
-            Get a Quote <span aria-hidden="true">↗</span>
+            Request a Service <span aria-hidden="true">↗</span>
           </Button>
         </div>
       )}

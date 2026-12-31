@@ -9,7 +9,7 @@ interface PageCtaProps {
   actionHref?: string;
 }
 
-export default function PageCta({ title, body, actionLabel = 'Get a Quote', actionHref }: PageCtaProps) {
+export default function PageCta({ title, body, actionLabel = 'Request a Service', actionHref }: PageCtaProps) {
   const dispatch = useAppDispatch();
 
   return (
