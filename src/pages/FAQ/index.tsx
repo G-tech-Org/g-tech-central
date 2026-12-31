@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { PageCta } from '@components/ui';
 
 type Category = 'Services' | 'Media & Design' | 'Support';
@@ -68,8 +67,7 @@ export default function FAQ() {
         </div>
       </section>
 
-      <PageCta title="Still have questions?" body="Can't find the answer you're looking for? Our team is ready to help you navigate your technology needs." actionLabel="Contact Support" />
-      <p className="sr-only"><Link to="/contact">Contact G-Tech support</Link></p>
+      <PageCta title="Still have questions?" body="Can't find the answer you're looking for? Our team is ready to help you navigate your technology needs." actionLabel="Contact Support" actionHref="/contact" />
     </main>
   );
 }
