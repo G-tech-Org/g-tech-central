@@ -32,7 +32,7 @@ export default function Header() {
           <img
             src="/brand/g-tech-logo.png"
             alt="G-Tech Central"
-            className="brand-logo h-9 w-auto sm:h-10"
+            className="brand-logo h-11 w-auto sm:h-12"
           />
         </Link>
         <div className="hidden lg:flex items-center gap-1 rounded-full border border-border-subtle bg-surface-dim/60 p-1">
