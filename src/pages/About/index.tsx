@@ -15,6 +15,12 @@ const LEADERS = [
     bio: 'Leading G-Tech with a commitment to technical precision, business innovation, and transformative digital solutions across Cameroon and globally.',
   },
   {
+    name: 'Tah Kevin Muluh',
+    role: 'Administrator',
+    image: '/team/tah-kevin-muluh-administrator.jpg',
+    bio: 'Supporting G-Tech with dependable administration and day-to-day operational coordination.',
+  },
+  {
     name: 'Abolaji Abiola',
     role: 'Product Lead',
     image: '/team/abiola-lead-product-design.jpg',
