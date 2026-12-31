@@ -32,15 +32,15 @@ export default function Services() {
         </p>
       </section>
 
-      <div className="border-t border-white/8">
+      <div className="border-t border-border-subtle">
         {SERVICES.map((service, index) => (
           <section
             key={service.id}
             id={service.id}
-            className="scroll-mt-28 border-b border-white/8"
+            className="scroll-mt-28 border-b border-border-subtle"
           >
             <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-16 grid grid-cols-1 md:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-start">
-              <div className="rounded-3xl bg-surface-container-lowest border border-white/8 min-h-[220px] p-8 flex flex-col justify-between">
+              <div className="rounded-3xl bg-surface-container-lowest border border-border-subtle min-h-[220px] p-8 flex flex-col justify-between">
                 <p className="font-label-md text-teal uppercase">
                   {String(index + 1).padStart(2, '0')} / {String(SERVICES.length).padStart(2, '0')}
                 </p>

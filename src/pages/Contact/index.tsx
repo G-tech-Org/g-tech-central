@@ -66,8 +66,8 @@ export default function Contact() {
           </div>
 
           {submitted ? (
-            <div className="flex flex-col items-center justify-center bg-surface-container-lowest border border-white/8 rounded-3xl p-12 text-center min-h-[320px]">
-              <div className="w-14 h-14 rounded-full bg-teal text-on-secondary flex items-center justify-center mb-4">
+            <div className="flex flex-col items-center justify-center bg-surface-container-lowest border border-border-subtle rounded-3xl p-12 text-center min-h-[320px]">
+              <div className="w-14 h-14 rounded-full bg-success text-on-success flex items-center justify-center mb-4">
                 <svg viewBox="0 0 24 24" className="w-7 h-7" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -76,7 +76,7 @@ export default function Contact() {
               <p className="font-body-md text-body-md text-on-surface-variant mt-2">We will be in touch soon.</p>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-3xl border border-white/8 bg-surface-container-lowest p-6 md:p-8">
+            <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-3xl border border-border-subtle bg-surface-container-lowest p-6 md:p-8">
               {submitError && (
                 <p className="rounded-xl bg-error-container px-4 py-3 text-sm text-on-error-container" role="alert">
                   {submitError}

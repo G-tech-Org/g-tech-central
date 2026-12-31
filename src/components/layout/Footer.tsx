@@ -4,12 +4,12 @@ import { NAV_LINKS } from '@/data/nav';
 
 export default function Footer() {
   return (
-    <footer className="bg-surface w-full border-t border-white/8">
+    <footer className="bg-surface w-full border-t border-border-subtle">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-10 px-margin-mobile md:px-margin-desktop py-section-padding max-w-container-max mx-auto">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5 mb-5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal text-on-secondary font-bold text-sm">G</span>
-            <h3 className="font-display text-2xl text-on-primary">G-Tech</h3>
+            <img src="/brand/g-tech-symbol.png" alt="" className="h-12 w-12" />
+            <h3 className="font-display text-2xl text-on-primary">G-Tech Central</h3>
           </div>
           <p className="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">
             Design, media, software, and hardware for ambitious teams in Bamenda and beyond.
@@ -50,7 +50,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-white/8">
+      <div className="px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-border-subtle">
         <p className="font-body-md text-sm text-on-surface-variant">
           © {new Date().getFullYear()} G-Tech. Bamenda, Cameroon.
         </p>

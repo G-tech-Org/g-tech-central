@@ -154,13 +154,13 @@ export default function Portfolio() {
                 className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 font-label-md text-label-md uppercase tracking-[0.08em] transition-all duration-200 ${
                   isActive
                     ? 'border-teal bg-teal text-on-secondary'
-                    : 'border-white/10 bg-transparent text-on-surface-variant hover:border-teal hover:text-teal'
+                    : 'border-border bg-transparent text-on-surface-variant hover:border-teal hover:text-teal'
                 }`}
               >
                 <span>{filter}</span>
                 <span
                   className={`inline-flex min-w-6 items-center justify-center rounded-full px-1.5 py-0.5 text-[11px] font-bold ${
-                    isActive ? 'bg-black/10 text-on-secondary' : 'bg-white/5 text-on-surface-variant'
+                    isActive ? 'bg-overlay/10 text-on-secondary' : 'bg-surface-variant text-on-surface-variant'
                   }`}
                 >
                   {categoryCounts[filter]}
@@ -174,7 +174,7 @@ export default function Portfolio() {
       <section className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-20" aria-live="polite">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
           {visibleProjects.map((project) => (
-            <article key={project.title} className="group overflow-hidden rounded-3xl bg-surface-container-lowest border border-white/8">
+            <article key={project.title} className="group overflow-hidden rounded-3xl bg-surface-container-lowest border border-border-subtle">
               <div className="aspect-[1.35] overflow-hidden bg-surface-container">
                 {project.video ? (
                   <video

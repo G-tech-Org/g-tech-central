@@ -34,7 +34,7 @@ export default function FAQ() {
             value={search}
             onChange={(event) => setSearch(event.target.value)}
             placeholder="Search for answers..."
-            className="w-full rounded-full border border-white/10 bg-surface-container-lowest py-3.5 px-5 font-body-md text-body-md text-on-surface outline-none focus:border-teal"
+            className="w-full rounded-full border border-border bg-surface-container-lowest py-3.5 px-5 font-body-md text-body-md text-on-surface outline-none focus:border-teal"
           />
         </label>
       </section>
@@ -47,11 +47,11 @@ export default function FAQ() {
             return (
               <section key={category} aria-labelledby={`faq-${category}`}>
                 <h2 id={`faq-${category}`} className="font-headline-sm text-headline-sm text-on-background mb-5">{category}</h2>
-                <div className="overflow-hidden rounded-3xl bg-surface-container-lowest border border-white/8">
+                <div className="overflow-hidden rounded-3xl bg-surface-container-lowest border border-border-subtle">
                   {categoryQuestions.map((item, index) => {
                     const isOpen = openQuestion === item.question;
                     return (
-                      <div key={item.question} className={index ? 'border-t border-white/8' : ''}>
+                      <div key={item.question} className={index ? 'border-t border-border-subtle' : ''}>
                         <button type="button" aria-expanded={isOpen} onClick={() => setOpenQuestion(isOpen ? null : item.question)} className="flex w-full items-center justify-between gap-6 px-5 py-4 text-left font-body-md text-body-md text-on-background hover:text-teal">
                           <span>{item.question}</span>
                           <span aria-hidden="true" className="text-teal text-xl">{isOpen ? '−' : '+'}</span>

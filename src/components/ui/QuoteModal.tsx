@@ -114,7 +114,7 @@ export default function QuoteModal() {
 
   return (
     <div
-      className="fixed inset-0 z-[80] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fadeIn"
+      className="fixed inset-0 z-[80] flex items-center justify-center p-4 bg-overlay backdrop-blur-sm animate-fadeIn"
       onClick={handleClose}
       role="presentation"
     >
@@ -123,10 +123,10 @@ export default function QuoteModal() {
         role="dialog"
         aria-modal="true"
         aria-labelledby="quote-modal-title"
-        className="bg-surface-container-lowest w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden border border-white/10 relative animate-scaleUp"
+        className="bg-surface-container-lowest w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden border border-border relative animate-scaleUp"
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="bg-surface-container px-6 py-5 text-on-background flex items-center justify-between border-b border-white/8">
+        <div className="bg-surface-container px-6 py-5 text-on-background flex items-center justify-between border-b border-border-subtle">
           <div>
             <h2 id="quote-modal-title" className="font-display text-2xl">
               Request a project quote
@@ -148,7 +148,7 @@ export default function QuoteModal() {
         <div className="p-6 max-h-[80vh] overflow-y-auto">
           {submitted ? (
             <div className="py-12 text-center flex flex-col items-center">
-              <div className="w-16 h-16 bg-teal/20 text-teal rounded-full flex items-center justify-center mb-4">
+              <div className="w-16 h-16 bg-success-container text-success rounded-full flex items-center justify-center mb-4">
                 <svg viewBox="0 0 24 24" className="w-8 h-8" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <path d="M5 12l5 5L20 7" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -165,7 +165,7 @@ export default function QuoteModal() {
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-4">
               {submitError && (
-                <p className="rounded-lg bg-coral/10 px-4 py-3 text-sm text-coral" role="alert">
+                <p className="rounded-lg bg-error-container px-4 py-3 text-sm text-on-error-container" role="alert">
                   {submitError}
                 </p>
               )}
@@ -182,7 +182,7 @@ export default function QuoteModal() {
                       className={`p-3 rounded-xl border text-xs font-bold text-left transition-all ${
                         service === item.id
                           ? 'border-teal bg-teal text-on-secondary'
-                          : 'border-white/10 text-on-surface-variant hover:border-teal/50'
+                          : 'border-border text-on-surface-variant hover:border-teal/50'
                       }`}
                     >
                       {item.title}
@@ -227,7 +227,7 @@ export default function QuoteModal() {
                     id="quote-budget"
                     value={budget}
                     onChange={(e) => setBudget(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-white/10 bg-surface-container-low text-on-surface text-sm outline-none transition-all focus:border-teal"
+                    className="w-full px-4 py-3 rounded-xl border border-border bg-surface-container-low text-on-surface text-sm outline-none transition-all focus:border-teal"
                   >
                     {BUDGETS.map((item) => (
                       <option key={item.value} value={item.value}>

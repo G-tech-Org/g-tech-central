@@ -37,7 +37,7 @@ export default function About() {
               G-Tech is a creative and technical solutions company based in Bamenda, Cameroon. We help businesses, brands, and individuals grow through graphic design, media production, professional ads campaigns, social media growth, software development, and reliable tech sales.
             </p>
           </div>
-          <div className="rounded-3xl border border-white/8 bg-surface-container-lowest p-8 min-h-[240px] flex flex-col justify-between">
+          <div className="rounded-3xl border border-border-subtle bg-surface-container-lowest p-8 min-h-[240px] flex flex-col justify-between">
             <div>
               <span className="eyebrow">Our philosophy</span>
               <h2 className="font-headline-sm text-headline-sm text-on-background mt-3 mb-3">Institutional stability and modern agility</h2>
@@ -45,7 +45,7 @@ export default function About() {
                 We combine structured engineering, creative visual storytelling, and reliable delivery to help you lead in the digital era.
               </p>
             </div>
-            <div className="pt-6 border-t border-white/8 flex items-center justify-between text-xs text-teal font-bold uppercase tracking-[0.12em]">
+            <div className="pt-6 border-t border-border-subtle flex items-center justify-between text-xs text-teal font-bold uppercase tracking-[0.12em]">
               <span>Trustworthy</span>
               <span>•</span>
               <span>Innovative</span>
@@ -58,7 +58,7 @@ export default function About() {
 
       <section className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <article className="rounded-3xl bg-surface-container-lowest p-8 border border-white/8">
+          <article className="rounded-3xl bg-surface-container-lowest p-8 border border-border-subtle">
             <p className="eyebrow mb-5">Mission</p>
             <h2 className="font-headline-sm text-headline-sm text-on-background mb-3">Our Mission</h2>
             <p className="font-body-md text-body-md text-on-surface-variant">
@@ -75,7 +75,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20 border-y border-white/8">
+      <section className="py-16 md:py-20 border-y border-border-subtle">
         <div className="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
           <div className="mb-12">
             <p className="eyebrow mb-4">Timeline</p>
@@ -84,7 +84,7 @@ export default function About() {
           </div>
           <ol className="space-y-0">
             {MILESTONES.map((milestone, index) => (
-              <li key={milestone.year} className="grid grid-cols-[5rem_1fr] gap-6 border-t border-white/8 py-8">
+              <li key={milestone.year} className="grid grid-cols-[5rem_1fr] gap-6 border-t border-border-subtle py-8">
                 <p className="font-display text-2xl text-teal">{milestone.year}</p>
                 <div>
                   <h3 className="font-headline-sm text-xl text-on-background mb-2">{milestone.title}</h3>
@@ -110,7 +110,7 @@ export default function About() {
           {LEADERS.map((leader) => (
             <article
               key={leader.name}
-              className="group overflow-hidden rounded-3xl bg-surface-container-lowest border border-white/8"
+              className="group overflow-hidden rounded-3xl bg-surface-container-lowest border border-border-subtle"
             >
               <div className="aspect-[3/4] overflow-hidden bg-surface-container">
                 <img

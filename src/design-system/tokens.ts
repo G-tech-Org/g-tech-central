@@ -1,51 +1,40 @@
-// ─── G-Tech Design System Tokens ──────────────────────────────────────────────
-// Version 1.1 — dark editorial studio
+// ─── G-Tech Semantic Theme Tokens ─────────────────────────────────────────────
 
-export const colors = {
-  primary: '#08080a',
-  primaryContainer: '#101014',
-  onPrimary: '#f3f0e8',
-  onPrimaryContainer: '#7fc6a4',
-  inversePrimary: '#7fc6a4',
-
-  secondary: '#7fc6a4',
-  secondaryContainer: '#7fc6a4',
-  onSecondary: '#0d1712',
-  onSecondaryContainer: '#0d1712',
-
-  tertiary: '#f3f0e8',
-  tertiaryContainer: '#1a1a1f',
-  onTertiary: '#08080a',
-  onTertiaryContainer: '#f3f0e8',
-
-  surface: '#08080a',
-  surfaceDim: '#050506',
-  surfaceBright: '#1a1a1f',
-  surfaceContainerLowest: '#101014',
-  surfaceContainerLow: '#141418',
-  surfaceContainer: '#1a1a1f',
-  surfaceContainerHigh: '#222228',
-  surfaceContainerHighest: '#2c2c34',
-  onSurface: '#f3f0e8',
-  onSurfaceVariant: '#a8a29c',
-
-  background: '#08080a',
-  onBackground: '#f3f0e8',
-
-  outline: '#3f3f46',
-  outlineVariant: '#27272a',
-
-  error: '#ff6b6b',
-  errorContainer: '#3a1212',
-  onError: '#1a0606',
-  onErrorContainer: '#ffb4b4',
-
-  accent: {
-    coral: '#7fc6a4',
-    teal: '#7fc6a4',
-    navy: '#101014',
+export const themeColors = {
+  dark: {
+    background: '#08080a',
+    onBackground: '#f3f0e8',
+    surface: '#08080a',
+    onSurface: '#f3f0e8',
+    surfaceVariant: '#1b1b20',
+    onSurfaceVariant: '#b5b0aa',
+    surfaceContainerLowest: '#101014',
+    surfaceContainerLow: '#141418',
+    surfaceContainer: '#1a1a1f',
+    surfaceContainerHigh: '#222228',
+    surfaceContainerHighest: '#2c2c34',
+    primary: '#08080a',
+    onPrimary: '#f3f0e8',
+    primaryContainer: '#101014',
+    onPrimaryContainer: '#69dcff',
+    secondary: '#69dcff',
+    onSecondary: '#07131a',
+    secondaryContainer: '#9d63ff',
+    onSecondaryContainer: '#ffffff',
+    border: '#41414a',
+    borderSubtle: '#303038',
+    error: '#ff7a72',
+    onError: '#250606',
+    errorContainer: '#521a18',
+    onErrorContainer: '#ffd3d0',
+    success: '#32d583',
+    onSuccess: '#052e16',
+    successContainer: '#123c26',
+    onSuccessContainer: '#b9f7d1',
   },
 } as const;
+
+export const colors = themeColors;
 
 export const typography = {
   fontFamily: {

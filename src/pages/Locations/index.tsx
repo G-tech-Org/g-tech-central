@@ -62,7 +62,7 @@ export default function Locations() {
               Meet our team in Bambili or Bamenda to discuss design, media, software, and technology solutions for your next project.
             </p>
           </div>
-          <div className="rounded-3xl border border-white/8 bg-surface-container-lowest px-5 py-4 md:max-w-xs">
+          <div className="rounded-3xl border border-border-subtle bg-surface-container-lowest px-5 py-4 md:max-w-xs">
             <p className="font-label-md text-teal uppercase">Planning a visit?</p>
             <p className="font-body-md text-body-md text-on-surface-variant mt-2">Send us a message first so we can prepare the right person to meet you.</p>
           </div>
@@ -72,7 +72,7 @@ export default function Locations() {
           {LOCATIONS.map((location) => (
             <article
               key={location.name}
-              className="bg-surface-container-lowest rounded-3xl overflow-hidden border border-white/8 flex flex-col"
+              className="bg-surface-container-lowest rounded-3xl overflow-hidden border border-border-subtle flex flex-col"
             >
               <LocationMap location={location} />
 
@@ -101,7 +101,7 @@ export default function Locations() {
                   <a href={location.mapUrl} target="_blank" rel="noreferrer" aria-label={`Get directions to ${location.name}`} className="w-full bg-teal hover:brightness-110 text-on-secondary font-label-md text-label-md py-3 px-4 rounded-full transition-colors duration-200 flex items-center justify-center gap-2 font-bold uppercase tracking-[0.08em] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-background">
                     Get directions
                   </a>
-                  <a href="mailto:g.technologies237@gmail.com" className="w-full border border-white/15 text-on-background hover:border-teal hover:text-teal font-label-md text-label-md py-3 px-4 rounded-full transition-colors duration-200 flex items-center justify-center gap-2 font-bold uppercase tracking-[0.08em] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+                  <a href="mailto:g.technologies237@gmail.com" className="w-full border border-border text-on-background hover:border-teal hover:text-teal font-label-md text-label-md py-3 px-4 rounded-full transition-colors duration-200 flex items-center justify-center gap-2 font-bold uppercase tracking-[0.08em] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-background">
                     Email the team
                   </a>
                 </div>
